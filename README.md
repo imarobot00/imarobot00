@@ -43,7 +43,6 @@ I am especially interested in how AI systems move from experiments to reliable a
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-102230?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-111827?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG%20Systems-111827?style=flat-square)
-![AI Security](https://img.shields.io/badge/AI%20Security-7F1D1D?style=flat-square)
 ![MLOps](https://img.shields.io/badge/MLOps-1F2937?style=flat-square)
 ![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-374151?style=flat-square)
 
@@ -56,20 +55,18 @@ I am especially interested in how AI systems move from experiments to reliable a
 ### Frameworks and Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi,flask,streamlit,nodejs,react&perline=8" alt="Frameworks and libraries" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi,flask&perline=8" alt="Frameworks and libraries" />
 </p>
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![Ragas](https://img.shields.io/badge/Ragas-Evaluation-334155?style=flat-square)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-334155?style=flat-square)
-![FastEmbed](https://img.shields.io/badge/FastEmbed-334155?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 ### Databases and Vector Stores
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&perline=8" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=8" alt="Databases" />
 </p>
 
 ![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20Database-DC244C?style=flat-square)
@@ -79,11 +76,10 @@ I am especially interested in how AI systems move from experiments to reliable a
 ### Cloud, DevOps, and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,git,github,linux,vscode&perline=9" alt="Cloud and tools" />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux,vscode&perline=9" alt="Cloud and tools" />
 </p>
 
 ![Render](https://img.shields.io/badge/Render-Deployment-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Fly.io](https://img.shields.io/badge/Fly.io-Deployment-7B3FF2?style=flat-square)
 ![LangSmith](https://img.shields.io/badge/LangSmith-Tracing-1F2937?style=flat-square)
 ![uv](https://img.shields.io/badge/uv-Python%20Package%20Manager-111827?style=flat-square)
 
