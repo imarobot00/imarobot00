@@ -89,7 +89,6 @@ I am especially interested in how AI systems move from experiments to reliable a
 ![Intrusion Detection](https://img.shields.io/badge/Intrusion%20Detection-7F1D1D?style=flat-square)
 ![Network Security](https://img.shields.io/badge/Network%20Security-991B1B?style=flat-square)
 ![SDN](https://img.shields.io/badge/Software--Defined%20Networking-1E3A8A?style=flat-square)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=white)
 
 ---
