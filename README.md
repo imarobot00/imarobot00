@@ -87,7 +87,7 @@ I am especially interested in how AI systems move from experiments to reliable a
 <div align="center">
 
 <a href="https://github.com/imarobot00">
-  <img height="170" src="https://github-readme-stats-imarobot00.vercel.app/api?username=imarobot00&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=imarobot00&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub statistics" />
 </a>
 <a href="https://github.com/imarobot00">
   <img height="170" src="https://streak-stats.demolab.com?user=imarobot00&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub streak statistics" />
@@ -98,7 +98,7 @@ I am especially interested in how AI systems move from experiments to reliable a
 <div align="center">
 
 <a href="https://github.com/imarobot00">
-  <img height="180" src="https://github-readme-stats-imarobot00.vercel.app/api/top-langs/?username=imarobot00&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=imarobot00&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
 </a>
 
 </div>
