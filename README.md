@@ -1,13 +1,3 @@
-<!--
-Replace all placeholder values before publishing:
-- YOUR_NAME
-- YOUR_GITHUB_USERNAME
-- YOUR_LINKEDIN_USERNAME
-- YOUR_EMAIL@example.com
-- YOUR_PORTFOLIO_URL
-- YOUR_REPOSITORY_NAME
--->
-
 <div align="center">
 
 # Bipul Dahal
@@ -22,6 +12,7 @@ I build and study practical AI systems across machine learning, deep learning, L
 [![GitHub](https://img.shields.io/badge/GitHub-imarobot00-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imarobot00)
 
 </div>
+
 ---
 
 ## About Me
@@ -31,8 +22,6 @@ I am a Computer Science student focused on becoming an AI Engineer and research-
 I am especially interested in how AI systems move from experiments to reliable applications: data pipelines, retrieval systems, model evaluation, deployment, observability, and safety. Python is my primary language, and I use it to build projects that combine research ideas with practical engineering.
 
 ---
-
-
 
 ## Technical Skills
 
@@ -97,14 +86,20 @@ I am especially interested in how AI systems move from experiments to reliable a
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=imarobot00&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-<img height="170" src="https://streak-stats.demolab.com?user=imarobot00&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub streak statistics" />
+<a href="https://github.com/imarobot00">
+  <img height="170" src="https://github-readme-stats-imarobot00.vercel.app/api?username=imarobot00&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/imarobot00">
+  <img height="170" src="https://streak-stats.demolab.com?user=imarobot00&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub streak statistics" />
+</a>
 
 </div>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imarobot00&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
+<a href="https://github.com/imarobot00">
+  <img height="180" src="https://github-readme-stats-imarobot00.vercel.app/api/top-langs/?username=imarobot00&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
+</a>
 
 </div>
 
@@ -131,7 +126,6 @@ I am especially interested in how AI systems move from experiments to reliable a
     <td><strong>Email</strong></td>
     <td><a href="mailto:dahalbipul999@gmail.com">dahalbipul999@gmail.com</a></td>
   </tr>
-  
   <tr>
     <td><strong>GitHub</strong></td>
     <td><a href="https://github.com/imarobot00">github.com/imarobot00</a></td>
