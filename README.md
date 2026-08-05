@@ -109,7 +109,7 @@ I am especially interested in how AI systems move from experiments to reliable a
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=imarobot00&theme=github-dark&hide_border=true&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF" alt="GitHub contribution activity graph" />
+[![Bipul's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=imarobot00&theme=github-dark&hide_border=true&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
