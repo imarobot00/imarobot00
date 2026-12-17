@@ -2,7 +2,7 @@
 
 # Bipul Dahal
 
-### Computer Science Student | Aspiring AI Engineer | Machine Learning and LLM Systems Builder
+### Engineering Student | Aspiring AI Engineer | Machine Learning and LLM Systems Builder
 
 I build and study practical AI systems across machine learning, deep learning, LLM applications, RAG pipelines, AI security, networking, and research-oriented software engineering.
 
@@ -17,7 +17,7 @@ I build and study practical AI systems across machine learning, deep learning, L
 
 ## About Me
 
-I am a Computer Science student focused on becoming an AI Engineer and research-oriented software engineer. My work is centered on building systems that connect machine learning, LLMs, security, networking, and production software practices.
+I am a Engineering Graduate focused on becoming an AI Engineer and research-oriented software engineer. My work is centered on building systems that connect machine learning, LLMs, security, networking, and production software practices.
 
 I am especially interested in how AI systems move from experiments to reliable applications: data pipelines, retrieval systems, model evaluation, deployment, observability, and safety. Python is my primary language, and I use it to build projects that combine research ideas with practical engineering.
 
